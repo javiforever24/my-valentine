@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ffb6c1, #800020);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  border: 20px solid transparent;
+  border-image: linear-gradient(45deg,#ffccd5,#ff8fab,#c9184a) 1;
+}
+
+section {
+  min-height: 100vh;
+  padding: 60px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+h1 { font-size: 42px; }
+p { font-size: 18px; max-width: 800px; margin: auto; line-height: 1.6; }
+
+button {
+  margin: 20px;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: #ff4d6d;
+  color: white;
+}
+button:hover { transform: scale(1.08); }
+
+/* FLOWERS */
+.flowers {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.flower {
+  position: absolute;
+  top: -10%;
+  font-size: 26px;
+  opacity: 0.15;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translateY(120vh); }
+}
+
+/* ENVELOPE */
+.envelope {
+  font-size: 80px;
+  cursor: pointer;
+}
+.letter {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.8s ease;
+  background: rgba(255,255,255,0.95);
+  color: #800020;
+  padding: 0 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.envelope.open + .letter {
+  max-height: 400px;
+  padding: 20px;
+}
+
+/* TIMELINE */
+.timeline {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+}
+.event {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 15px;
+}
+.event img {
+  width: 200px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* MOMENTS BOXES (ONLY ADDITION: gift hint) */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 20px;
+}
+.box {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.box::before {
+  content: "🎁 Tap to Open";
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.box img, .box p {
+  display: none;
+}
+.box.open img, .box.open p {
+  display: block;
+}
+.box img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* GAME (ADDITION ONLY) */
+.quiz { max-width: 600px; margin: auto; }
+.q { display: none; }
+.q.active { display: block; }
+.q button { width: 100%; }
+
+/* POPUP */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+.popup-box {
+  background: white;
+  color: #800020;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* MUSIC */
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 5;
+}
+</style>
+</head>
+
+<body>
+
+<!-- FLOWERS -->
+<div class="flowers">
+  <div class="flower" style="left:10%;animation-duration:24s;">🌸</div>
+  <div class="flower" style="left:30%;animation-duration:28s;">🌷</div>
+  <div class="flower" style="left:50%;animation-duration:26s;">🌹</div>
+  <div class="flower" style="left:70%;animation-duration:30s;">🌸</div>
+  <div class="flower" style="left:90%;animation-duration:32s;">🌷</div>
+</div>
+
+<!-- PAGE 1 -->
+<section>
+<h1>Hey My Cute lil Baby ❤️</h1>
+<p>Will you be my Valentine Forever 👀?</p>
+
+<button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">YES 💖</button>
+
+<button onmouseover="this.style.position='absolute';
+this.style.left=Math.random()*80+'%';
+this.style.top=Math.random()*80+'%';">NO 😋</button>
+</section>
+
+<!-- PAGE 2 -->
+<section id="letter">
+<h1>This is for you my Sweetheart 💌</h1>
+
+<div class="envelope" onclick="this.classList.toggle('open')">✉️</div>
+<div class="letter">
+<p>
+This is our first Valentine's Day, I wanted to make it special, of course nothing can be more special than you, every day is Valentine's Day for us, isn't it? My love for you is increasing every day. You are the only one in my mind no matter what I do. You are the reason for my smile. You have control over my mood, if I am happy its because of you and if I am sad eheheh. You are always there in my mind even if I am sleeping.. when I wake up in the morning the first thing in my mind is jaguuu.. Your importance in my life is so deep that I cannot explain in words, idk how can I tell u all my obsession for u at ones. I can feel your fragrance at least once a day.. If I talk about your eyes not just today, my entire life I will be crazy about their beauty.. your lips, those rosy pink lips.. and your Hair Words fall short for your hair. How can a person be so beautiful from top to bottom, Your heart is equally beautiful.. The way you love me.. You understand me in every little thing of mine.. and genuinely I am saying this to you.. You take so much care of me, What more could I want from you After all I got everything in you, Just stay with me always, You are my forever.. No matter if we fight so what happened?? What bad will happen between us Whatever happens but the love will never end, right? No matter how big the fight becomes, we will not get fed up with each other, right? No matter how many fights we had, I choose you — every single day.. and Jagriti, I will tell you one thing from my side very clearly, Vishnu Sharma will never leave his Jagriti no matter what happens because without you I am incomplete.. you complete me.. Happy valentine's day meri cutie, I love you so so so so so much🫂❤️🤌🏻♾️✨🫶🏻🧿💌🌸
+</p>
+</div>
+
+<button onclick="document.getElementById('timeline').scrollIntoView({behavior:'smooth'})">Our Journey →</button>
+</section>
+
+<!-- PAGE 3 -->
+<section id="timeline">
+<h1>Javi Timelines ⏳</h1>
+
+<div class="timeline">
+  <div class="event">❤️ 26Oct 2024 – We met for the first time<br><img src="t1.jpeg"></div>
+  <div class="event">💕 31Mar 2025 – We got into relationship<br><img src="t2.jpeg"></div>
+  <div class="event">💔 14May 2025 – We went on a date for the first time<br><img src="t3.jpeg"></div>
+  <div class="event">🤍 29Aug 2025 – We had our first kiss<br><img src="t4.jpeg"></div>
+  <div class="event">💞 03Nov 2025 – I introduced her to my mother<br><img src="t5.jpeg"></div>
+</div>
+
+<button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Our Moments →</button>
+</section>
+
+<!-- PAGE 4 -->
+<section id="memories">
+<h1>Javi Moments 📸</h1>
+
+<div class="gallery">
+  <div class="box" onclick="this.classList.toggle('open')"><img src="1.jpeg"><p>"When love is real, smiles come naturally".🧿</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="2.jpeg"><p>“Best part of my birthday? Her.”🥹</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="3.jpeg"><p>“A kiss that carried all my feelings.”😌</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="4.jpeg"><p>“Some blessings walk next to you.”🫂</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="5.jpeg"><p>“That’s where my worries ended.”✨</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="6.jpeg"><p>“This moment deserved silence.”🌸</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="7.jpeg"><p>“Love lives in the way she kisses me.”🫶🏻</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="8.jpeg"><p>“If you’re wondering—yes, I’m blushing.”🫣</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="9.jpeg"><p>“Love feels purer when prayed together.”❤️</p></div>
+  <div class="box" onclick="this.classList.toggle('open')"><img src="10.jpeg"><p>“This simple touch holds a thousand emotions.”🫠</p></div>
+</div>
+
+<button onclick="document.getElementById('love-game').scrollIntoView({behavior:'smooth'})">Play a Game →</button>
+</section>
+
+<!-- GAME SECTION (ONLY ADDITION) -->
+<section id="love-game">
+<h1>Let’s Play a Game Together 🎮❤️</h1>
+<p>Answer all questions correctly and win a mystery gift 🎁</p>
+
+<div class="quiz">
+  <div class="q active"><h3>1. Who loves you the most?</h3><button onclick="nextQ()">Me ❤️</button></div>
+  <div class="q"><h3>2. Who chooses you every day?</h3><button onclick="nextQ()">Your forever 🧿</button></div>
+  <div class="q"><h3>3. Who is obsessed with you so badly?</h3><button onclick="nextQ()">Always me 😌</button></div>
+  <div class="q"><h3>4. Who wants a lifetime with you?</h3><button onclick="nextQ()">Us 🤍</button></div>
+  <div class="q"><h3>5. Who is your mystery gift from?</h3><button onclick="winGame()">Vishnu 💖</button></div>
+</div>
+</section>
+
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <h1>YAY 🎉</h1>
+    <p>You won the mystery gift 🎁</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<button onclick="document.getElementById('future').scrollIntoView({behavior:'smooth'})">Our Future →</button>
+</section>
+
+<!-- PAGE 5 (UNCHANGED) -->
+<section id="future">
+<h1>Jagriti Weds Ambuj 💍</h1>
+<img src="future.jpeg" width="300">
+<p>
+Just imagine if this is our wedding card "Jagriti Weds Ambuj" Think about that day when the promises we've made, the dreams we've seen together ..our love and trust for each other, our desire for each other..our long wait, so many years of hard work and our wish to live a lifetime with each other, when they come true, then look at this picture this will be us then.. we will have a fun-filled life, there will be some complaints and grievances too, but this is life...all our dreams will start coming into reality, we will be getting married.. I couldn't be able to control my emotions.. When I'll see you all dressed up for me.. It will feel as if I have achieved something in life.. Each moment will pass through my eyes and I will be lost.. I want to see this day come true.. It was God's wish that we met.. He tests us so much that we get ready for tomorrow.. Then we have to walk on the path shown by him...we have to stay together always Baby.. we are made for each other, otherwise these pure coincidences do not happen just like that.. ❤️
+</p>
+</section>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="song.mpeg" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="document.getElementById('music').play()">🎵 Play Our Song</button>
+
+<script>
+let gameIndex = 0;
+const gameQs = document.querySelectorAll(".quiz .q");
+function nextQ() {
+  gameQs[gameIndex].classList.remove("active");
+  gameIndex++;
+  gameQs[gameIndex].classList.add("active");
+}
+function winGame() {
+  document.getElementById("popup").style.display = "flex";
+}
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
